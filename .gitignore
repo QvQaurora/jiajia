@@ -1,0 +1,33 @@
+# Qt / qmake build
+Build/
+build/
+debug/
+release/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*_qml.cpp
+qmlcache_loader.cpp
+*.qmlc
+*.jsc
+.qmake.stash
+Makefile*
+*.pro.user
+*.pro.user.*
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

@@ -1,0 +1,80 @@
+﻿佳佳的小程序 - 第三方开源软件声明
+================================
+
+本程序（filter.exe 及同目录运行库）在开发与运行中使用了以下第三方开源组件。
+本声明旨在履行相关开源许可证的告知义务，便于用户了解其权利与义务。
+也可在程序内通过「软件声明」切换查看本文件与 Qt 许可全文。
+
+
+一、本程序自身
+--------------
+程序业务逻辑与界面由开发者编写。
+除第三方组件外的原创部分，版权归开发者所有。
+开源仓库地址：https://github.com/QvQaurora/jiajia
+
+
+二、Qt（The Qt Company Ltd.）
+----------------------------
+组件名称：Qt 5.14.2（Qt Core / Gui / Qml / Quick / Network / Widgets / Svg /
+          ActiveQt 等）
+许可协议：GNU Lesser General Public License version 3 (LGPLv3)
+          （并补充适用 GNU General Public License version 3）
+版权声明：Copyright (C) The Qt Company Ltd. 及相应贡献者
+官网/许可说明：https://www.qt.io/licensing
+
+说明：
+1. 本发行包以动态库（.dll）形式附带 Qt 运行库，未对 Qt 源码作私有修改。
+2. 完整许可文本见「Qt 许可全文」（LICENSE.Qt.txt），可在程序内切换查看。
+3. 根据 LGPLv3，您有权获取并替换本程序所使用的对应 Qt 库（在遵守 LGPLv3 的前提下）。
+4. Qt 官方开源许可详情、部分模块可能适用的 GPL 限制等，请以 Qt 官方文档为准。
+
+
+三、QtXlsx（Debao Zhang）
+------------------------
+组件名称：QtXlsx
+作者：Debao Zhang <hello@debao.me>
+版权：Copyright (c) 2013-2014 Debao Zhang
+许可协议：MIT License
+
+许可全文：
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+四、MinGW 运行时
+----------------
+组件名称：MinGW-w64 运行时库（如 libgcc_s_dw2-1.dll、libstdc++-6.dll、
+          libwinpthread-1.dll 等）
+说明：上述库随本程序动态链接分发，分别适用其上游项目许可
+     （通常包含 GCC Runtime Library Exception 等条款）。
+更多信息可参考 MinGW-w64 / GCC 官方文档。
+
+
+五、其他说明
+------------
+1. 请将本声明文件与 LICENSE.Qt.txt 与程序一并保留、分发。
+2. 本程序按“现状”提供，开发者不对因使用本程序产生的任何直接或间接损失承担责任。
+3. 本声明不构成法律意见。如需商用或大规模分发，建议另行咨询专业法律人士，
+   或向 The Qt Company 了解商业许可方案。
+
+
+文件清单（与本声明相关）
+------------------------
+- 开源软件声明.txt / opensource_notice.txt   （本文件）
+- LICENSE.Qt.txt       （Qt 官方开源许可全文，含 GPLv3 / LGPLv3）

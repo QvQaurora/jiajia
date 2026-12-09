@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>star.ico</file>
+        <file>main.qml</file>
+        <file>licenses/opensource_notice.txt</file>
+        <file>licenses/LICENSE.Qt.txt</file>
+    </qresource>
+</RCC>

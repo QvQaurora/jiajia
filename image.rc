@@ -1,0 +1,3 @@
+// Windows 任务栏 / 资源管理器认数字 ID 的应用图标；勿用未定义的符号名（会被当成字符串资源）
+#define IDI_APPICON 1
+IDI_APPICON ICON DISCARDABLE "star.ico"
